@@ -1,29 +1,29 @@
 {
-  "note": "Paste each product's checkout URL (https://...) to activate its Buy button. Leave an empty string to keep the 'Checkout link not configured yet' state. If you open the site via file:// after editing this file, also run: node build-embed.mjs",
+  "note": "Each product's checkout URL (Stripe-hosted payment link). Checkout is live: after payment Stripe shows the download link and ZIP password on its confirmation page and in the receipt email. Opened over http(s), the site reads this file directly; build-embed.mjs copies it into app.js for file:// use.",
   "links": {
     "travel-planner-pack": {
-      "checkoutUrl": ""
+      "checkoutUrl": "https://buy.stripe.com/6oU00k2N3bfv39a1RC3ZK06"
     },
     "budget-debt-payoff-pack": {
-      "checkoutUrl": ""
+      "checkoutUrl": "https://buy.stripe.com/3cI28sgDT1EV9xyeEo3ZK07"
     },
     "adhd-home-cleaning-pack": {
-      "checkoutUrl": ""
+      "checkoutUrl": "https://buy.stripe.com/7sY00kcnDabr4decwg3ZK0a"
     },
     "moving-planner-workbook": {
-      "checkoutUrl": ""
+      "checkoutUrl": "https://buy.stripe.com/4gMbJ2cnDerH4de53O3ZK0b"
     },
     "meal-planner-grocery-pack": {
-      "checkoutUrl": ""
+      "checkoutUrl": "https://buy.stripe.com/00w00k5Zf97n7pqao83ZK0n"
     },
     "home-inventory-records": {
-      "checkoutUrl": ""
+      "checkoutUrl": "https://buy.stripe.com/9B64gA0EVabraBCbsc3ZK0o"
     },
     "garden-planner-journal": {
-      "checkoutUrl": ""
+      "checkoutUrl": "https://buy.stripe.com/bJe3cw3R7cjzfVW9k43ZK0q"
     },
     "reading-journal-book-tracker": {
-      "checkoutUrl": ""
+      "checkoutUrl": "https://buy.stripe.com/3cI9AUbjz4R7256bsc3ZK0t"
     }
   }
 }
