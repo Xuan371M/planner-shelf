@@ -1,0 +1,29 @@
+{
+  "note": "Paste each product's checkout URL (https://...) to activate its Buy button. Leave an empty string to keep the 'Checkout link not configured yet' state. If you open the site via file:// after editing this file, also run: node build-embed.mjs",
+  "links": {
+    "travel-planner-pack": {
+      "checkoutUrl": ""
+    },
+    "budget-debt-payoff-pack": {
+      "checkoutUrl": ""
+    },
+    "adhd-home-cleaning-pack": {
+      "checkoutUrl": ""
+    },
+    "moving-planner-workbook": {
+      "checkoutUrl": ""
+    },
+    "meal-planner-grocery-pack": {
+      "checkoutUrl": ""
+    },
+    "home-inventory-records": {
+      "checkoutUrl": ""
+    },
+    "garden-planner-journal": {
+      "checkoutUrl": ""
+    },
+    "reading-journal-book-tracker": {
+      "checkoutUrl": ""
+    }
+  }
+}
